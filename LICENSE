@@ -1,0 +1,73 @@
+# NMLFF License
+## No More Law For Fabric
+
+**Version 1.0**
+
+Copyright (c) 2026 Onbort
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and its associated files (the "Software"), to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
+
+## Definitions
+
+**"Original Author"** means the person or entity that owns the copyright to the original components of the Software.
+
+**"Original Components"** means original code, textures, models, sounds, assets, documentation, and other creative content included in the Software and owned by the Original Author.
+
+**"Fabric Port"** means a version of the Software, or a derivative work based on it, adapted to run on the Fabric mod loader or any of its forks.
+
+**"Unauthorized Fabric Port"** means a Fabric Port created, published, or distributed without the explicit written permission of the Original Author.
+
+## 1. No Unauthorized Fabric Ports
+
+Creating, publishing, or distributing an Unauthorized Fabric Port is prohibited under this license.
+
+This restriction applies to ports and derivative works that use, reproduce, adapt, or incorporate Original Components protected by the Original Author's rights.
+
+Official Fabric Ports and derivative versions adapted for Fabric are permitted only with the explicit written permission of the Original Author.
+
+This restriction does not prohibit independently created software that does not copy, reproduce, or derive from the Software's protected Original Components.
+
+## 2. Modification and Redistribution
+
+Users are permitted to use, modify, copy, merge, publish, and redistribute the Software and modified versions of it, including versions adapted for other mod loaders, provided that:
+
+- The original copyright notice is retained.
+- A copy of this license is included with redistributed copies.
+- All conditions of this license are respected.
+- No Unauthorized Fabric Port is created, published, or distributed.
+
+## 3. Third-Party Content
+
+This license applies only to content for which the Original Author holds the necessary rights.
+
+Third-party code, textures, models, sounds, assets, and other materials remain subject to their respective licenses and permissions.
+
+Nothing in this license overrides the terms of third-party licenses.
+
+## 4. Commercial Use
+
+Commercial use, including selling copies or modified versions of the Software, is permitted, provided that all conditions of this license are respected.
+
+Commercial use does not grant permission to create, publish, or distribute an Unauthorized Fabric Port.
+
+## 5. License Changes
+
+The Original Author may publish new versions of the NMLFF License.
+
+Each version of the Software remains governed by the version of the license under which it was originally distributed, unless the relevant parties explicitly agree otherwise.
+
+New versions of the Software may be distributed under a newer version of the NMLFF License.
+
+## 6. Copyright and Ownership
+
+The Original Author retains ownership of all Original Components protected by their copyright.
+
+This license does not transfer ownership of the Software or its Original Components to users.
+
+All rights not expressly granted under this license are reserved by the Original Author, to the extent permitted by applicable law.
+
+## 7. Disclaimer of Warranty and Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
